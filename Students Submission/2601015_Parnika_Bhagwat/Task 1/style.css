@@ -38,7 +38,7 @@
 .img1 img {
     width: 45px;
     height: 45px;
-    object-fit: contain;
+    object-fit: contain; /* place image in container perfectly*/
     
 }
 
